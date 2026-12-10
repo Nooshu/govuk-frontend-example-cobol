@@ -1,5 +1,7 @@
 # COBOL Frontend
 
+**Live demo:** <https://cobol-frontend-wktjy6gueq-nw.a.run.app/>
+
 A COBOL web server for an example GOV.UK service, **Apply for a fishing rod licence**, plus a site generated from the [GOV.UK Frontend](https://design-system.service.gov.uk/) 6.6.0 test fixtures.
 
 The licence journey is rendered by COBOL. Answers are kept in memory for the life of the process and tied to a `session` cookie. The service does not take payment, send email, or issue a real licence. The fixture catalogue, fees page, CSS, JavaScript, fonts, and images are static files. A Node script runs at image build time, reads each component's `fixtures.json`, and writes one HTML page per fixture inside the GOV.UK page template. Interactive components are started with `initAll()`.
